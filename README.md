@@ -4,15 +4,10 @@ Remote MCP server: `https://mcp.toiseai.com/mcp` (Streamable HTTP). Official MCP
 
 ## Overview (English)
 
-**Name:** TOISE — French land & commercial real estate
+*One address. The whole deal.*
 
-**Tagline:** One address. The whole deal.
-
-**Short description (≤ 160 chars):**
 French land & commercial real estate: zoning (PLU), owners, DVF sales, permits, developer appraisal. 80 MCP tools on sourced, dated public data.
 
-
-**Long description:**
 
 TOISE is the land platform for commercial real estate in France: find, qualify, price and track a deal — for developers, retail networks, investors, banks and local authorities. The remote MCP server brings 80 tools (74 read-only, 6 write) and 419 functions into your AI: Claude, ChatGPT, Cursor, LobeChat or any Streamable HTTP agent.
 
@@ -31,9 +26,7 @@ Beyond a free parcel / DVF / zoning / EPC / risk MCP, TOISE covers the whole dea
 
 **Access:** basic tools work without an account, free of charge. Free account, no card required (Discovery plan). Plans: Solo €25 excl. VAT/month, Team €149 excl. VAT/month, Enterprise on quote from €12,000 excl. VAT/year. Auth via OAuth (the client opens the sign-in page) or API key header `Authorization: Bearer toise_sk_…`.
 
-**Category:** Business Services (fallback: Information Retrieval)
-
-**Tags:** real-estate, commercial-real-estate, land, france, cadastre, zoning, urban-planning, plu, dvf, property-owners, sirene, bodacc, developer-appraisal, epc, building-permits, open-data, proptech, foncier, immobilier, urbanisme
+**Keywords:** real-estate, commercial-real-estate, land, france, cadastre, zoning, urban-planning, plu, dvf, property-owners, sirene, bodacc, developer-appraisal, epc, building-permits, open-data, proptech, foncier, immobilier, urbanisme
 
 ## Install / Installation
 
@@ -114,14 +107,9 @@ Clients en stdio seulement : `npx -y mcp-remote https://mcp.toiseai.com/mcp`.
 
 ## Présentation (français)
 
-**Nom :** TOISE — plateforme foncière (France)
+*Une adresse. Toute l'opération.*
 
-**Slogan :** Une adresse. Toute l'opération.
-
-**Description courte (≤ 160 car.) :**
 Foncier et immobilier d'entreprise en France : PLU, propriétaires, DVF, permis, bilan promoteur. 80 outils MCP, données publiques sourcées et datées.
-
-**Description longue :**
 
 TOISE est la plateforme foncière de l'immobilier d'entreprise : trouver, analyser, chiffrer et suivre une opération — pour promoteurs, enseignes et réseaux, investisseurs, banques et collectivités. Le serveur MCP distant met 80 outils (74 en lecture seule, 6 en écriture) et 419 fonctions dans votre IA : Claude, ChatGPT, Cursor, LobeChat ou tout agent compatible Streamable HTTP.
 
@@ -139,10 +127,6 @@ Au-delà d'un MCP gratuit parcelle / DVF / zonage / DPE / risques, TOISE couvre 
 - **Suivre ses biens** : portefeuille, état locatif, échéances, suivi des parcelles et exports (Excel, PDF, CSV).
 
 **Accès :** sans compte, les outils de base sont utilisables gratuitement. Compte gratuit sans carte bancaire (offre Découverte). Offres : Solo 25 € HT/mois, Équipe 149 € HT/mois, Entreprise sur devis dès 12 000 € HT/an. Authentification OAuth (le client ouvre la page de connexion) ou clé API en en-tête `Authorization: Bearer toise_sk_…`.
-
-**Catégorie :** Business Services (repli : Information Retrieval)
-
-**Tags :** foncier, immobilier, immobilier-entreprise, cadastre, plu, urbanisme, dvf, proprietaires, sirene, bodacc, promotion-immobiliere, bilan-promoteur, dpe, permis-de-construire, france, open-data, real-estate, commercial-real-estate, land, zoning, proptech
 
 **Éditeur :** ABBAQ (TOISE) — https://toiseai.com
 
