@@ -1,12 +1,21 @@
 {
   "identifier": "abbaq-toise",
-  "name": "TOISE — French land and real estate intelligence",
-  "version": "1.0.0",
-  "description": "French land intelligence from public data: corporate owners, PLU zoning rules quoted page by page, buildable capacity, DVF sales, appraisals, risks. 71 tools, every figure sourced.",
-  "author": "ABBAQ SAS",
+  "name": "TOISE — French land & commercial real estate",
+  "version": "1.4.0",
+  "author": "ABBAQ",
   "authorUrl": "https://toiseai.com",
-  "homepage": "https://toiseai.com",
+  "category": "business-services",
   "cloudEndpoint": "https://mcp.toiseai.com/mcp",
-  "category": "business",
-  "tags": ["real-estate", "france", "land", "urbanism", "open-data", "property"]
+  "homepage": "https://toiseai.com/connecteur.html",
+  "icon": "https://toiseai.com/favicon.svg",
+  "description": "French land & commercial real estate: zoning (PLU), owners, DVF sales, permits, developer appraisal. 80 MCP tools on sourced, dated public data.",
+  "tags": ["real-estate", "commercial-real-estate", "land", "france", "cadastre", "zoning", "urban-planning", "plu", "dvf", "property-owners", "sirene", "bodacc", "developer-appraisal", "epc", "building-permits", "open-data", "proptech", "foncier", "immobilier", "urbanisme"],
+  "localizations": [
+    {
+      "locale": "fr-FR",
+      "name": "TOISE — plateforme foncière (France)",
+      "description": "Foncier et immobilier d'entreprise en France : PLU, propriétaires, DVF, permis, bilan promoteur. 80 outils MCP, données publiques sourcées et datées.",
+      "tags": ["foncier", "immobilier", "immobilier-entreprise", "cadastre", "plu", "urbanisme", "dvf", "proprietaires", "bodacc", "bilan-promoteur", "dpe", "permis-de-construire", "france", "open-data"]
+    }
+  ]
 }
